@@ -1,6 +1,6 @@
 # Handoff
 
-_Last updated: 2026-11-20 · Claude_
+_Last updated: 2026-11-22 · Claude_
 
 ## Current goal
 Share files and conversation context between Claude Code and Codex across the desktop and laptop.
@@ -18,6 +18,7 @@ Share files and conversation context between Claude Code and Codex across the de
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
 
 - Optional: to control laptop/desktop from a cloud session, install the Claude desktop app on each and share the folder via Settings → Claude Code → Remote Control (one computer per cloud session; feature may not be available to all accounts yet).
+  - 2026-11-22: DESKTOP-6HDQ0BB shares `Documents` via Remote Control, but it is not offered to cloud sessions (likely needs a Claude app update). Fallback: run the session on the desktop and control it from phone/web.
 
 ## Key decisions & preferences
 - Git is the sync method between machines; each tool's own data (`~/.claude`, `~/.codex`) is not synced.
