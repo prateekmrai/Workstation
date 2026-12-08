@@ -21,6 +21,7 @@ Share files and conversation context between Claude Code and Codex across the de
 - Not yet tried by hand (add photos, print to PDF, check page 2).
 
 ## Open questions
+- User to do: set the Workstation default branch to `main` on GitHub (Settings → General → Default branch). Cloud sessions can't change repository settings.
 - Remote Control (2026-11-22): DESKTOP-6HDQ0BB shares `Documents`, but cloud sessions aren't offered it (probably needs a Claude app update). Fallback: run the session on the desktop and control it from phone or web.
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
 
