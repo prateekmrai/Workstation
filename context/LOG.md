@@ -1,5 +1,8 @@
 # Session log (newest first)
 
+## 2026-12-08 · claude · vm
+Applied RMA photos migration to test + live; Branch checks green. Push to main blocked from cloud session; publish pending.
+
 ## 2026-12-08 · Claude · cloud
 Built RMA return photos in a1-team on branch claude/rma-return-photos. Migration not applied, not published.
 
