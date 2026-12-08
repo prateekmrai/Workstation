@@ -18,6 +18,7 @@ Share files and conversation context between Claude Code and Codex across the de
 - Branch `claude/rma-return-photos` is pushed. It adds photos of returned items to an RMA, printed from page 2 of the RMA paperwork.
 - Migration `supabase/migrations/20261208120000_a1_rma_photos.sql` is NOT applied yet. Apply it to the test project, then live, before merging to main.
 - Not yet run: browser test, GitHub Branch checks. Typecheck passes. The migration was tested on a local Postgres.
+- Live and test storage access rules checked: identical, so the migration fits both. Waiting on the user to approve applying it (test, then live) and merging to main.
 
 ## Open questions
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
