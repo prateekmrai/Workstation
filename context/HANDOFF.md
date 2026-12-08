@@ -21,6 +21,7 @@ Share files and conversation context between Claude Code and Codex across the de
 - Not yet tried by hand (add photos, print to PDF, check page 2).
 
 ## Open questions
+- The Workstation repo has no `main`. Its default branch is claude/serene-brahmagupta-la0sbq, and sessions write to separate claude/* branches, so the handoff notes are split. Asked the user whether to create `main` from claude/gallant-lamport-fll5vz, make it the default and merge the other branches in.
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
 
 ## Key decisions & preferences
