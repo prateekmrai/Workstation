@@ -17,7 +17,8 @@ Share files and conversation context between Claude Code and Codex across the de
 ## Done: RMA return photos (repo prateekmrai/a1-team), published 2026-12-08
 - Commit 3cd4cec on main; Deploy production run 48062923356 succeeded.
 - Migration `20261208120000_a1_rma_photos.sql` applied: test ledger 20261208123707, live ledger 20261208123808. Still to do: add a [CLAUDE] line to the shared Jarvis context on the desktop.
-- Not yet tried by hand on the live site (add photos, print to PDF, check page 2).
+- Test estimate made on the TEST site for a walkthrough: TEST-RMA-1 (id 82860c32-853e-4ff7-b96b-a40d2d946641), $1,139.38. The nightly 3:30 AM refresh wipes it.
+- Not yet tried by hand (add photos, print to PDF, check page 2).
 
 ## Open questions
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
