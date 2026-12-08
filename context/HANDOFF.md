@@ -1,6 +1,6 @@
 # Handoff
 
-_Last updated: 2026-11-13 · Claude_
+_Last updated: 2026-12-08 · Claude_
 
 ## Current goal
 Share files and conversation context between Claude Code and Codex across the desktop and laptop.
@@ -13,6 +13,11 @@ Share files and conversation context between Claude Code and Codex across the de
 ## Next steps
 - Clone this repo on both the desktop and the laptop, then open Claude Code and Codex from that folder.
 - Try it: in one tool, say "handoff"; in the other, start a session and check that it picks up.
+
+## In progress: RMA return photos (repo prateekmrai/a1-team)
+- Branch `claude/rma-return-photos` is pushed. It adds photos of returned items to an RMA, printed from page 2 of the RMA paperwork.
+- Migration `supabase/migrations/20261208120000_a1_rma_photos.sql` is NOT applied yet. Apply it to the test project, then live, before merging to main.
+- Not yet run: browser test, GitHub Branch checks. Typecheck passes. The migration was tested on a local Postgres.
 
 ## Open questions
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
