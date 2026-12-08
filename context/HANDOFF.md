@@ -14,11 +14,10 @@ Share files and conversation context between Claude Code and Codex across the de
 - Clone this repo on both the desktop and the laptop, then open Claude Code and Codex from that folder.
 - Try it: in one tool, say "handoff"; in the other, start a session and check that it picks up.
 
-## In progress: RMA return photos (repo prateekmrai/a1-team)
-- Branch `claude/rma-return-photos` (commit 3cd4cec) adds photos of returned items to an RMA, printed from page 2 of the RMA paperwork.
-- Migration `20261208120000_a1_rma_photos.sql` is APPLIED to test (ledger 20261208123707) and live (ledger 20261208123808). Record this in the shared Jarvis context on the desktop.
-- GitHub Branch checks passed on 3cd4cec (run 48062264137).
-- NOT published yet: the cloud session was blocked from pushing to main. Next step: from the desktop, `git fetch github`, then `git push github 3cd4cec:main` (or merge the branch), and watch Deploy production.
+## Done: RMA return photos (repo prateekmrai/a1-team), published 2026-12-08
+- Commit 3cd4cec on main; Deploy production run 48062923356 succeeded.
+- Migration `20261208120000_a1_rma_photos.sql` applied: test ledger 20261208123707, live ledger 20261208123808. Still to do: add a [CLAUDE] line to the shared Jarvis context on the desktop.
+- Not yet tried by hand on the live site (add photos, print to PDF, check page 2).
 
 ## Open questions
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
