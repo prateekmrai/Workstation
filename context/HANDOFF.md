@@ -21,6 +21,7 @@ Share files and conversation context between Claude Code and Codex across the de
 - NOT published yet: the cloud session was blocked from pushing to main. Next step: from the desktop, `git fetch github`, then `git push github 3cd4cec:main` (or merge the branch), and watch Deploy production.
 
 ## Open questions
+- RMA photos: user asked for a delete option. "Remove" already exists (it hides the photo and keeps the file). Waiting to hear whether deletion should be permanent and whether to rename the button "Delete" with a confirm step.
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
 
 ## Key decisions & preferences
