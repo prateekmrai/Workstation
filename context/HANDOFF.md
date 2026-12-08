@@ -21,9 +21,11 @@ Share files and conversation context between Claude Code and Codex across the de
 - Not yet tried by hand (add photos, print to PDF, check page 2).
 
 ## Open questions
-- The Workstation repo has no `main`. Its default branch is claude/serene-brahmagupta-la0sbq, and sessions write to separate claude/* branches, so the handoff notes are split. Asked the user whether to create `main` from claude/gallant-lamport-fll5vz, make it the default and merge the other branches in.
+- Remote Control (2026-11-22): DESKTOP-6HDQ0BB shares `Documents`, but cloud sessions aren't offered it (probably needs a Claude app update). Fallback: run the session on the desktop and control it from phone or web.
 - Codex hook file format was written from search results, not the official docs (blocked from the cloud session). Verify with `/hooks` in Codex.
 
 ## Key decisions & preferences
+- Workstation `main` is the one shared branch for handoff notes (2026-12-08). Older session branches were merged into it.
+- Test estimate TEST-RMA-1 is also on LIVE (id 1bafd141-a0cf-422c-b73e-bfd539951002), at the user's request. Void any test RMAs and trash the estimate when done.
 - RMA photos: "Remove" only takes a photo off the RMA paperwork; the stored file is kept (user, 2026-12-08).
 - Git is the sync method between machines; each tool's own data (`~/.claude`, `~/.codex`) is not synced.
