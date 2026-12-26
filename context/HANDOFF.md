@@ -1,6 +1,6 @@
 # Handoff
 
-_Last updated: 2026-12-08 · Claude_
+_Last updated: 2026-12-26 · Claude_
 
 ## Current goal
 Share files and conversation context between Claude Code and Codex across the desktop and laptop.
@@ -19,6 +19,12 @@ Share files and conversation context between Claude Code and Codex across the de
 - Migration `20261208120000_a1_rma_photos.sql` applied: test ledger 20261208123707, live ledger 20261208123808. Still to do: add a [CLAUDE] line to the shared Jarvis context on the desktop.
 - Test estimate made on the TEST site for a walkthrough: TEST-RMA-1 (id 82860c32-853e-4ff7-b96b-a40d2d946641), $1,139.38. The nightly 3:30 AM refresh wipes it.
 - Not yet tried by hand (add photos, print to PDF, check page 2).
+
+## Waiting on user: unsend BOL B2026120148-3 (LIVE, a1-team), 2026-12-26
+- Asked: unsend, remove signature, assign to Javier. NOTHING CHANGED YET.
+- The app has no unsend. Signatures are locked by trigger `a1_delivery_signatures_no_update`; load is completed + finalized, so `assign_delivery_ticket` refuses it.
+- Needs a one-off live DB fix: archive then remove signature and its proof photo record, clear finalized fields, remove unsent load -4 (2 items go back to -3), assign Javier. Asked user to confirm lifting the lock and removing -4.
+- No invoice or BOL email exists for -3.
 
 ## Open questions
 - Remote Control (2026-11-22): DESKTOP-6HDQ0BB shares `Documents`, but cloud sessions aren't offered it (probably needs a Claude app update). Fallback: run the session on the desktop and control it from phone or web.
